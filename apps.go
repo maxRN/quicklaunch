@@ -21,7 +21,7 @@ func applications() []application {
 	if err != nil {
 		log.Fatal(err)
 	}
-	var apps []application
+	apps := []application{{"Finder", "/System/Library/CoreServices/Finder.app"}}
 	var scan func(string, bool)
 	scan = func(dir string, descend bool) {
 		entries, err := os.ReadDir(dir)
